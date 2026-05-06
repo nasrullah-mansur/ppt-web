@@ -60,9 +60,7 @@ const incomeStreams = [
     "Freelancing",
     "Building SaaS products",
     "Teaching & mentoring",
-    "Blogging & content creation",
     "Open-source contribution",
-    "Personal digital products",
 ];
 
 const earningLevels = [

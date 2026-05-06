@@ -49,7 +49,7 @@ const skills = [
 
 export default function Banner() {
     return (
-        <section className="relative min-h-screen overflow-hidden bg-bg text-text font-sans selection:bg-accent-1 selection:text-bg">
+        <section id="about" className="relative min-h-screen overflow-hidden bg-bg text-text font-sans selection:bg-accent-1 selection:text-bg">
             {/* Background effects */}
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.08),transparent_35%),radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.06),transparent_35%)]" />
             <div className="absolute -top-24 -right-24 h-[420px] w-[420px] rounded-full bg-accent-1/20 blur-[130px]" />

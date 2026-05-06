@@ -12,7 +12,7 @@ import {
 export default function Question() {
     return (
         <section
-            id="career"
+            id="contact"
             className="relative overflow-hidden bg-bg py-32 text-text"
         >
             <div className="absolute inset-0 opacity-[0.07] pointer-events-none">

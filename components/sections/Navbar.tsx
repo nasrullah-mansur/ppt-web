@@ -5,11 +5,11 @@ import { useState } from "react";
 import { FaGithub } from "react-icons/fa";
 
 const SECTIONS = [
-    { id: "definition", title: "About" },
-    { id: "modules", title: "Services" },
+    { id: "about", title: "About" },
+    { id: "services", title: "Services" },
     { id: "outline", title: "Outlines" },
     { id: "schedule", title: "Schedule" },
-    { id: "schedule", title: "Contact" },
+    { id: "contact", title: "Contact" },
 ];
 
 export default function Navbar() {
@@ -28,15 +28,17 @@ export default function Navbar() {
     return (
         <nav className="fixed left-0 right-0 top-0 z-50 border-b border-border bg-card/70 px-6 py-4 text-text backdrop-blur-xl">
             <div className="mx-auto flex max-w-7xl items-center justify-between">
-                <div className="flex items-center gap-3 text-2xl font-black tracking-tighter">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-accent-1 to-accent-2 shadow-lg shadow-accent-1/20">
-                        <Code2 size={21} className="text-bg" />
-                    </div>
+                <a href="#about">
+                    <div className="flex items-center gap-3 text-2xl font-black tracking-tighter">
+                        <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-accent-1 to-accent-2 shadow-lg shadow-accent-1/20">
+                            <Code2 size={21} className="text-bg" />
+                        </div>
 
-                    <span>
-                        FULLSTACK<span className="text-accent-1">.DEV</span>
-                    </span>
-                </div>
+                        <span className="hidden md:block">
+                            FULLSTACK<span className="text-accent-1">.DEV</span>
+                        </span>
+                    </div>
+                </a>
 
                 <div className="hidden rounded-full border border-border bg-bg/50 px-3 py-2 backdrop-blur lg:flex">
                     {SECTIONS.map((section) => (

@@ -27,7 +27,7 @@ import { FaGithub } from "react-icons/fa";
 export default function Modules() {
     return (
         <section
-            id="modules"
+            id="outline"
             className="relative overflow-hidden border-y border-border bg-card py-32 text-text"
         >
             <div className="absolute -top-32 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-accent-1/10 blur-[130px]" />

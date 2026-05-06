@@ -57,7 +57,7 @@ const objectives = [
 export default function Aim() {
     return (
         <section
-            id="architecture"
+            id="services"
             className="relative overflow-hidden bg-bg py-32 text-text"
         >
             <div className="absolute left-1/2 top-0 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-accent-1/10 blur-[130px]" />
