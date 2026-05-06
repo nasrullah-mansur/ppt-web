@@ -85,7 +85,7 @@ export default function Aim() {
 
                     <p className="mx-auto mt-6 max-w-2xl text-base font-medium leading-8 text-text-dim md:text-lg">
                         Our goal is to transform you into a full-stack architect. You won’t
-                        just learn syntax — you’ll learn how to design, build, deploy, and
+                        just learn syntax, you’ll learn how to design, build, deploy, and
                         scale real-world systems.
                     </p>
                 </motion.div>
